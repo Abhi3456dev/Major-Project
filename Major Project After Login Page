@@ -1,0 +1,23 @@
+const Navbar = () => {
+    return (
+        <div className="bg-white flex items-center justify-between px-8 py-4 shadow">
+            <div className="flex items-center gap-4">
+                <img
+                    className="h-12 w-auto"
+                    src="https://www.pw.live/_next/static/media/pw-logo.e76e9f50.webp"
+                    alt="Logo"
+                />
+                <span className="font-bold text-xl text-black">Let's Learn</span>
+            </div>
+            <div className="flex gap-8 text-black font-medium">
+                <a href="#" className="hover:text-purple-600">Vidyapeeth</a>
+                <a href="#" className="hover:text-purple-600">Upskilling</a>
+                <a href="#" className="hover:text-purple-600">PW Store (Books)</a>
+                <a href="#" className="hover:text-purple-600">Real Test</a>
+                <a href="#" className="hover:text-purple-600">Class 1st-8th</a>
+                <a href="#" className="hover:text-purple-600">Power Batch</a>
+            </div>
+        </div>
+    );
+};
+export default Navbar;
